@@ -1,6 +1,6 @@
 # Deep Origin / Public Core
 
-This repository contains the public core package for **Deep Origin** inside **Deep Origin Theory**.
+This repository contains the **English public core bundle** for **Deep Origin** inside **Deep Origin Theory**.
 
 ## Public Position
 
@@ -21,4 +21,8 @@ This repository does **not** present:
 - unfinished cosmology authority claims
 - internal governance records
 
-It presents the public core that can be named, read, and cited without importing active internal development material.
+It presents the English public core that can be named, read, and cited without importing active internal development material.
+
+The matching Arabic release mirror is carried in the umbrella public wave:
+
+- <https://github.com/osamaalhulays/deep-origin-theory/tree/main/ARABIC/DEEP_ORIGIN_PUBLIC_CORE_20260528>
