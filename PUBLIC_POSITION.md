@@ -2,7 +2,7 @@
 
 ## External reading
 
-**Deep Origin** is the deep-source lineage inside `Foundry Cosmology`: the place where deep origin becomes governed, routed, and progressively capable of carrying law.
+**Deep Origin** is the deep-source lineage inside `Deep Origin Theory`: the place where deep origin becomes governed, routed, and progressively capable of carrying law.
 
 ## Public core included here
 
