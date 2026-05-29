@@ -4,7 +4,7 @@ This repository contains the public core package for **Deep Origin** inside **De
 
 ## Public Position
 
-Deep Origin is presented here as the deep-source line of the theory, separated from live workshop tails and bounded to approval-cleared outward material.
+Deep Origin is presented here as the deep-source line of the theory, separated from unfinished internal extensions and bounded to approval-cleared outward material.
 
 ## Included
 
@@ -17,8 +17,8 @@ Deep Origin is presented here as the deep-source line of the theory, separated f
 
 This repository does **not** present:
 
-- live-tail closure
+- closure beyond the approved public core
 - unfinished cosmology authority claims
-- internal governance packets
+- internal governance records
 
-It presents the public core that can be named, read, and cited without importing the live workshop surface.
+It presents the public core that can be named, read, and cited without importing active internal development material.

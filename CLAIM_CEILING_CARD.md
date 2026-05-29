@@ -14,7 +14,7 @@
 - finite `T_ren` closure already achieved
 - nonnull cosmology opening
 - cosmology completion by depth transfer
-- any claim that the live tail is finished implicitly
+- any claim that unfinished internal extensions are implicitly complete
 
 ## Severity rule
 
