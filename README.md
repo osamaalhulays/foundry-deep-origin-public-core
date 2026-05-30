@@ -1,28 +1,19 @@
-# Deep Origin / Public Core
+# Deep Origin Public Core Package
 
-This repository contains the **English public core bundle** for **Deep Origin** inside **Deep Origin Theory**.
+This folder contains the outward-facing public-core package for **Deep Origin** inside **Deep Origin Theory**.
 
-## Public Position
+Package role:
 
-Deep Origin is presented here as the deep-source line of the theory, separated from unfinished internal extensions and bounded to approval-cleared outward material.
+- present the publishable structural core of `Deep Origin I / II / III`
+- keep the live tail outside the public package
+- prepare a clean outward record under the governing theory name
 
-## Included
+Included files:
 
+- `SOURCE_LAYER.md`
 - `PUBLIC_POSITION.md`
 - `CLAIM_CEILING_CARD.md`
 - `CORE_SEQUENCE.md`
 - `TAIL_EXCLUSION_NOTE.md`
-
-## Reading Rule
-
-This repository does **not** present:
-
-- closure beyond the approved public core
-- unfinished cosmology authority claims
-- internal governance records
-
-It presents the English public core that can be named, read, and cited without importing active internal development material.
-
-The matching Arabic release mirror is carried in the umbrella public wave:
-
-- <https://github.com/osamaalhulays/deep-origin-theory/tree/main/ARABIC/DEEP_ORIGIN_PUBLIC_CORE_20260528>
+- `PACKAGE_STATUS.json`
+- `PACKAGE_AUDIT.json`
