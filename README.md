@@ -1,6 +1,17 @@
 # Deep Origin Public Core Package
 
-This folder contains the outward-facing public-core package for **Deep Origin** inside **Deep Origin Theory**.
+This repository remains public as a bounded legacy/component surface from an
+earlier public topology inside **Deep Origin Theory**.
+
+## Current public route
+
+- canonical GitHub mirror:
+  [`deep-origin-theory`](https://github.com/osamaalhulays/deep-origin-theory)
+- current Zenodo record:
+  [`10.5281/zenodo.20618313`](https://doi.org/10.5281/zenodo.20618313)
+
+This repository is retained for traceability, not as a parallel current packet
+entry.
 
 Package role:
 
